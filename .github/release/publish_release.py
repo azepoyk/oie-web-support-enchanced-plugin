@@ -39,10 +39,10 @@ def stage(directory, tag, source_sha, client_tag, war_sha):
         "- engine-side APIs for message trees, JavaScript validation, and plugin UIs\n"
         "- extension datatype vocabulary descriptions and custom response variables\n"
         "- the embedded OIE web administrator, served at `/oie-webadmin/`\n\n"
-        f"Bundled web client: `gibson9583/oie-web-client@{client_tag}`\n\n"
+        f"Bundled web client: `azepoyk/oie-web-client-enchanced@{client_tag}`\n\n"
         f"WAR SHA-256: `{war_sha}`\n\n"
-        "Install the extension and restart OIE. The plugin JAR is signed and timestamped; "
-        "the bundled WAR is byte-identical to the verified client release. "
+        "Install the extension and restart OIE. The bundled WAR is byte-identical "
+        "to the verified client release. "
         "`release-receipt.json` records the plugin source commit and package hashes.\n")
     return verify(directory, tag, source_sha)
 
